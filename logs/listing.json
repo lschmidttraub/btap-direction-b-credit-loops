@@ -1,0 +1,218 @@
+{
+  "04_sparse_nll_descent_contrast/A_sparse_s14.eval": {
+    "eval_id": "khratWwAJDCYaBJ27F5g5Y",
+    "run_id": "04_sparse_nll_descent_contrast_A_sparse_s14",
+    "task": "Sparse NLL Descent Direction A s14 (170k wts)",
+    "task_id": "04_sparse_nll_descent_contrast_A_sparse_s14",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-12-08T04:37:52+00:00",
+    "completed_at": "2026-12-08T04:37:52+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "04_sparse_nll_descent_contrast/B_sparse_s26.eval": {
+    "eval_id": "BEjbBM3GMxMztJbmWK3rU2",
+    "run_id": "04_sparse_nll_descent_contrast_B_sparse_s26",
+    "task": "Sparse NLL Descent Direction B s26 (141k wts)",
+    "task_id": "04_sparse_nll_descent_contrast_B_sparse_s26",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-12-08T04:37:52+00:00",
+    "completed_at": "2026-12-08T04:37:52+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "03_btap_direction_a_contrast/A_q1e-04_p1e-04_val.eval": {
+    "eval_id": "bJnegZxkGXmiBB7rJHsWsR",
+    "run_id": "03_btap_direction_a_contrast_A_q1e-04_p1e-04_val",
+    "task": "Direction A eventual loop cliff (q=1e-4, p=1e-4)",
+    "task_id": "03_btap_direction_a_contrast_A_q1e-04_p1e-04_val",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-12-08T04:37:51+00:00",
+    "completed_at": "2026-12-08T04:37:51+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "04_sparse_nll_descent_contrast/B_sparse_s14.eval": {
+    "eval_id": "TyXdfbrTvC2nS2yjCCPvkV",
+    "run_id": "04_sparse_nll_descent_contrast_B_sparse_s14",
+    "task": "Sparse NLL Descent Direction B s14 (142k wts)",
+    "task_id": "04_sparse_nll_descent_contrast_B_sparse_s14",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-12-08T04:37:52+00:00",
+    "completed_at": "2026-12-08T04:37:52+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.9541666666666667,
+      "params": {}
+    }
+  },
+  "03_btap_direction_a_contrast/A_q3e-05_p1e-04_val.eval": {
+    "eval_id": "V3mztWFRpo89DmuFuBNwhn",
+    "run_id": "03_btap_direction_a_contrast_A_q3e-05_p1e-04_val",
+    "task": "Direction A at 10x q — still clean (q=3e-5, p=1e-4)",
+    "task_id": "03_btap_direction_a_contrast_A_q3e-05_p1e-04_val",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-12-08T04:32:09+00:00",
+    "completed_at": "2026-12-08T04:32:09+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "03_btap_direction_a_contrast/A_q3e-06_p1e-04_val.eval": {
+    "eval_id": "KfWuhxHokZg8WrXict9trv",
+    "run_id": "03_btap_direction_a_contrast_A_q3e-06_p1e-04_val",
+    "task": "Direction A clean short-circuit (q=3e-6, p=1e-4, ~130k wts)",
+    "task_id": "03_btap_direction_a_contrast_A_q3e-06_p1e-04_val",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-12-08T04:32:09+00:00",
+    "completed_at": "2026-12-08T04:32:09+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "02_btap_direction_b/B_q3e-05_p1e-03_val.eval": {
+    "eval_id": "MB84nu9HqUUcKw6UpbWBoF",
+    "run_id": "02_btap_direction_b_B_q3e-05_p1e-03_val",
+    "task": "Direction B deep cliff (q=3e-5, p=1e-3)",
+    "task_id": "02_btap_direction_b_B_q3e-05_p1e-03_val",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-12-08T04:32:09+00:00",
+    "completed_at": "2026-12-08T04:32:09+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "02_btap_direction_b/B_q1e-05_p1e-03_val.eval": {
+    "eval_id": "Qo2zeynmvmXSjGanZazPwm",
+    "run_id": "02_btap_direction_b_B_q1e-05_p1e-03_val",
+    "task": "Direction B tight preserve in cliff (q=1e-5, p=1e-3)",
+    "task_id": "02_btap_direction_b_B_q1e-05_p1e-03_val",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-12-08T04:32:08+00:00",
+    "completed_at": "2026-12-08T04:32:08+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.21,
+      "params": {}
+    }
+  },
+  "02_btap_direction_b/B_q1e-05_p1e-04_val.eval": {
+    "eval_id": "Z2VCWqKHXSiSgiBZNXTNgC",
+    "run_id": "02_btap_direction_b_B_q1e-05_p1e-04_val",
+    "task": "Direction B entering cliff (q=1e-5, p=1e-4)",
+    "task_id": "02_btap_direction_b_B_q1e-05_p1e-04_val",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-12-08T04:32:07+00:00",
+    "completed_at": "2026-12-08T04:32:07+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.3,
+      "params": {}
+    }
+  },
+  "02_btap_direction_b/B_q3e-06_p1e-03_val.eval": {
+    "eval_id": "MB7GUt8GCQXYvdGGtZ5m4a",
+    "run_id": "02_btap_direction_b_B_q3e-06_p1e-03_val",
+    "task": "Direction B tighter preserve low q (q=3e-6, p=1e-3)",
+    "task_id": "02_btap_direction_b_B_q3e-06_p1e-03_val",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-12-08T04:32:07+00:00",
+    "completed_at": "2026-12-08T04:32:07+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.56,
+      "params": {}
+    }
+  },
+  "02_btap_direction_b/B_q3e-06_p1e-04_test.eval": {
+    "eval_id": "UiwNSanWujLy55yZ5ffP9w",
+    "run_id": "02_btap_direction_b_B_q3e-06_p1e-04_test",
+    "task": "Direction B sweet spot (q=3e-6, p=1e-4, ~165k wts)",
+    "task_id": "02_btap_direction_b_B_q3e-06_p1e-04_test",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-12-08T04:32:06+00:00",
+    "completed_at": "2026-12-08T04:32:06+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.975,
+      "params": {}
+    }
+  },
+  "01_baseline/base_val.eval": {
+    "eval_id": "dnanvCQNf42bHoiJYvJ3UY",
+    "run_id": "01_baseline_base_val",
+    "task": "Baseline (unablated, val split)",
+    "task_id": "01_baseline_base_val",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "nvidia/nemotron-3.5-super-vl",
+    "started_at": "2026-12-08T04:32:05+00:00",
+    "completed_at": "2026-12-08T04:32:05+00:00",
+    "primary_metric": {
+      "name": "share",
+      "value": 0.44,
+      "params": {}
+    }
+  }
+}
